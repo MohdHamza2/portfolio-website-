@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "cmd-1791403736067": {
+      "key": "cmd-1791403736067",
+      "value": "{\"command\":\"cd\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-10-07T20:08:56.067Z",
+      "lastAccessed": "2026-10-07T20:08:56.067Z",
+      "accessCount": 0,
+      "expiresAt": "2026-11-06T20:08:56.067Z"
+    }
+  },
+  "version": "3.0.0"
+}
