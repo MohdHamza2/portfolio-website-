@@ -8,6 +8,15 @@
       "lastAccessed": "2026-10-07T20:08:56.067Z",
       "accessCount": 0,
       "expiresAt": "2026-11-06T20:08:56.067Z"
+    },
+    "cmd-1791404319646": {
+      "key": "cmd-1791404319646",
+      "value": "{\"command\":\"cd\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-10-07T20:18:39.646Z",
+      "lastAccessed": "2026-10-07T20:18:39.646Z",
+      "accessCount": 0,
+      "expiresAt": "2026-11-06T20:18:39.646Z"
     }
   },
   "version": "3.0.0"
