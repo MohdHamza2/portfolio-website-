@@ -118,7 +118,7 @@ export const projects: Project[] = [
     id: 9,
     title: "IEEE GRSS MJCET Official Website",
     description: "Developed and deployed the official website for IEEE GRSS MJCET, showcasing events, activities, and chapter initiatives. Built with React featuring a modern responsive design.",
-    image: "https://images.unsplash.com/photo-1531297172868-2244c1665822?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
     technologies: ["React", "Web Dev", "Frontend", "Responsive Design"],
     link: "https://web-nu-navy-19.vercel.app/",
     category: "Web Dev"
