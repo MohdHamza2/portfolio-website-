@@ -17,6 +17,15 @@
       "lastAccessed": "2026-10-07T20:18:39.646Z",
       "accessCount": 0,
       "expiresAt": "2026-11-06T20:18:39.646Z"
+    },
+    "cmd-1791404814641": {
+      "key": "cmd-1791404814641",
+      "value": "{\"command\":\"cd\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-10-07T20:26:54.641Z",
+      "lastAccessed": "2026-10-07T20:26:54.641Z",
+      "accessCount": 0,
+      "expiresAt": "2026-11-06T20:26:54.641Z"
     }
   },
   "version": "3.0.0"

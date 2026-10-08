@@ -33,7 +33,7 @@ export default function Hero({ isVisible }: HeroProps) {
           <div className="flex justify-center flex-wrap items-center gap-4 mb-10">
             <motion.div whileHover={{ scale: 1.05 }} className="flex items-center space-x-2 backdrop-blur-md bg-white/5 border border-white/10 px-5 py-2.5 rounded-full shadow-lg">
               <MapPin size={18} className="text-blue-400" />
-              <span className="text-sm font-medium">Hyderabad, India & Dubai, UAE</span>
+              <span className="text-sm font-medium">Hyderabad, India</span>
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} className="flex items-center space-x-2 backdrop-blur-md bg-white/5 border border-white/10 px-5 py-2.5 rounded-full shadow-lg">
               <BookOpen size={18} className="text-green-400" />
