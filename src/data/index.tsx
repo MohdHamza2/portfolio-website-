@@ -219,7 +219,7 @@ export const education: Education[] = [
   {
     id: 1,
     institution: "MJCET Hyderabad",
-    degree: "B.Tech in Artificial Intelligence and Machine Learning",
+    degree: "B.E in Artificial Intelligence and Machine Learning",
     period: "2022 - 2026",
     location: "Hyderabad, India",
     details: "Specializing in AI/ML with focus on medical applications and startup innovation",
