@@ -13,26 +13,26 @@ export default function Skills() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-extrabold mb-20 text-center bg-gradient-to-r from-purple-400 to-pink-500 text-transparent bg-clip-text"
+          className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-20 text-center bg-gradient-to-r from-purple-400 to-pink-500 text-transparent bg-clip-text"
         >
           Skills & Expertise
         </motion.h2>
         
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {skills.map((skill, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               whileInView={{ opacity: 1, scale: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-purple-500/50 shadow-2xl transition-all group"
+              className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-4 md:p-8 hover:border-purple-500/50 shadow-2xl transition-all group"
             >
-              <div className="flex items-center gap-5 mb-8 border-b border-white/5 pb-6">
-                <div className={`p-4 bg-gradient-to-br ${skill.color} bg-opacity-10 opacity-90 rounded-xl text-white shadow-lg group-hover:scale-110 transition-transform`}>
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-5 mb-6 sm:mb-8 border-b border-white/5 pb-4 sm:pb-6">
+                <div className={`p-3 sm:p-4 bg-gradient-to-br ${skill.color} bg-opacity-10 opacity-90 rounded-xl text-white shadow-lg group-hover:scale-110 transition-transform`}>
                   {skill.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-gray-100">{skill.category}</h3>
+                <h3 className="text-xl sm:text-2xl font-bold text-gray-100">{skill.category}</h3>
               </div>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
