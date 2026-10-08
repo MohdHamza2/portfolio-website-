@@ -17,10 +17,10 @@ export default function Hero({ isVisible }: HeroProps) {
           transition={{ duration: 0.8 }}
           className="mb-8"
         >
-          <h1 className="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 text-transparent bg-clip-text">
+          <h1 className="text-4xl sm:text-5xl md:text-8xl font-extrabold mb-6 tracking-tight bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 text-transparent bg-clip-text">
             HAMZA MOHAMMED
           </h1>
-          <div className="text-xl md:text-3xl font-medium text-gray-200 mb-4 h-10">
+          <div className="text-lg sm:text-xl md:text-3xl font-medium text-gray-200 mb-4 h-10">
             <span className="typing-animation pr-2">AI and Machine Learning Engineer</span>
           </div>
           <p className="text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -33,11 +33,11 @@ export default function Hero({ isVisible }: HeroProps) {
           <div className="flex justify-center flex-wrap items-center gap-4 mb-10">
             <motion.div whileHover={{ scale: 1.05 }} className="flex items-center space-x-2 backdrop-blur-md bg-white/5 border border-white/10 px-5 py-2.5 rounded-full shadow-lg">
               <MapPin size={18} className="text-blue-400" />
-              <span className="text-sm font-medium">Hyderabad, India & Dubai, UAE</span>
+              <span className="text-xs sm:text-sm font-medium">Hyderabad, India & Dubai, UAE</span>
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} className="flex items-center space-x-2 backdrop-blur-md bg-white/5 border border-white/10 px-5 py-2.5 rounded-full shadow-lg">
               <BookOpen size={18} className="text-green-400" />
-              <span className="text-sm font-medium">B.E AI/ML Graduate</span>
+              <span className="text-xs sm:text-sm font-medium">B.E AI/ML Graduate</span>
             </motion.div>
           </div>
         </motion.div>
@@ -71,7 +71,7 @@ export default function Hero({ isVisible }: HeroProps) {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto"
+          className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 max-w-5xl mx-auto"
         >
           {interests.map((interest, index) => (
             <motion.div 
