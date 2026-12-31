@@ -10,7 +10,7 @@ interface HeroProps {
 export default function Hero({ isVisible }: HeroProps) {
   return (
     <header id="home" className="min-h-screen flex items-center justify-center relative pt-20">
-      <div className="container mx-auto px-4 py-16 text-center">
+      <div className="container mx-auto px-4 py-8 md:py-16 text-center">
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -46,7 +46,7 @@ export default function Hero({ isVisible }: HeroProps) {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.2, duration: 0.5 }}
-          className="flex justify-center space-x-4 md:space-x-6 mb-16"
+          className="flex justify-center space-x-4 md:space-x-6 mb-10 md:mb-16"
         >
           {[
             { icon: <Github size={24} />, color: "text-gray-300", bg: "hover:bg-white/10 hover:border-white/30", href: "https://github.com/MohdHamza2" },
@@ -77,7 +77,7 @@ export default function Hero({ isVisible }: HeroProps) {
             <motion.div 
               key={index}
               whileHover={{ y: -8 }}
-              className="backdrop-blur-md bg-white/5 border border-white/10 p-6 rounded-2xl shadow-xl transition-all"
+              className="backdrop-blur-md bg-white/5 border border-white/10 p-4 md:p-6 rounded-2xl shadow-xl transition-all"
             >
               <div className="text-blue-400 mb-4 flex justify-center animate-float">{interest.icon}</div>
               <h3 className="font-semibold text-sm md:text-base mb-2 text-gray-200">{interest.title}</h3>

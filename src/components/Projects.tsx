@@ -5,17 +5,17 @@ import { projects } from '../data';
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 relative">
+    <section id="projects" className="py-14 md:py-20 relative">
       <div className="container mx-auto px-4 z-10 relative">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-extrabold mb-16 text-center bg-gradient-to-r from-cyan-400 to-blue-500 text-transparent bg-clip-text"
+          className="text-3xl md:text-5xl font-extrabold mb-10 md:mb-16 text-center bg-gradient-to-r from-cyan-400 to-blue-500 text-transparent bg-clip-text"
         >
           Featured Projects
         </motion.h2>
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {projects.map((project, index) => (
             <motion.div 
               key={project.id} 
@@ -25,7 +25,7 @@ export default function Projects() {
               transition={{ delay: index * 0.1 }}
               className="backdrop-blur-lg bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-cyan-500/50 transition-colors shadow-2xl group flex flex-col"
             >
-              <div className="relative overflow-hidden h-56">
+              <div className="relative overflow-hidden h-44 md:h-56">
                 <img 
                   src={project.image} 
                   alt={project.title} 
@@ -38,8 +38,8 @@ export default function Projects() {
                   </span>
                 </div>
               </div>
-              <div className="p-6 flex-1 flex flex-col">
-                <h3 className="text-2xl font-bold mb-3 text-gray-100">{project.title}</h3>
+              <div className="p-5 md:p-6 flex-1 flex flex-col">
+                <h3 className="text-xl md:text-2xl font-bold mb-3 text-gray-100">{project.title}</h3>
                 <p className="text-gray-400 mb-6 text-sm leading-relaxed flex-1">{project.description}</p>
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.technologies.map((tech, idx) => (

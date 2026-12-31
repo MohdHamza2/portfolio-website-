@@ -4,7 +4,7 @@ import { events } from '../data';
 
 export default function Events() {
   return (
-    <section id="events" className="py-24 relative overflow-hidden bg-black/30 w-full">
+    <section id="events" className="py-14 md:py-24 relative overflow-hidden bg-black/30 w-full">
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-500/10 rounded-full blur-[120px] pointer-events-none translate-y-1/2 translate-x-1/2" />
       
       <div className="container mx-auto px-4 z-10 relative">
@@ -12,12 +12,12 @@ export default function Events() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-extrabold mb-20 text-center bg-gradient-to-r from-orange-400 to-red-500 text-transparent bg-clip-text"
+          className="text-3xl md:text-5xl font-extrabold mb-10 md:mb-20 text-center bg-gradient-to-r from-orange-400 to-red-500 text-transparent bg-clip-text"
         >
           Events & Leadership
         </motion.h2>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {events.map((event, index) => (
             <motion.div 
               key={event.id} 
@@ -25,7 +25,7 @@ export default function Events() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-6 shadow-xl hover:border-orange-500/50 transition-all hover:-translate-y-2 group flex flex-col h-full"
+              className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-5 md:p-6 shadow-xl hover:border-orange-500/50 transition-all hover:-translate-y-2 group flex flex-col h-full"
             >
               <div className="flex items-start gap-5 mb-4">
                 <div className="p-3.5 bg-orange-500/10 border border-orange-500/20 rounded-xl text-orange-400 group-hover:scale-110 group-hover:bg-orange-500/20 transition-all shrink-0">

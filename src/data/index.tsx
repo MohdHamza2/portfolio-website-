@@ -41,6 +41,17 @@ export interface Education {
   icon: React.ReactNode;
 }
 
+export interface Publication {
+  id: number;
+  title: string;
+  authors: string;
+  journal: string;
+  issue: string;
+  date: string;
+  summary: string;
+  link: string;
+}
+
 export const projects: Project[] = [
   {
     id: 1,
@@ -130,8 +141,8 @@ export const experiences: Experience[] = [
     id: 1,
     title: "AI Software Developer (Intern)",
     organization: "Metapharsic Lifesciences",
-    period: "Jul 2026 - Present",
-    description: "Developing AI-powered healthcare software solutions including EHR systems, pharmacy management, and enterprise applications.",
+    period: "Jul 2026 - 25 Dec 2026",
+    description: "Developed AI-powered healthcare software solutions including EHR systems, pharmacy management, and enterprise applications.",
     achievements: [
       "Developed backend APIs for Electronic Health Record (EHR) system with patient management and clinical decision support",
       "Built comprehensive ERP system for paper mill operations with multi-tier workflows and inventory management",
@@ -212,6 +223,29 @@ export const experiences: Experience[] = [
       "Coordinated efforts between AWS CC and IEEE SMC societies"
     ],
     icon: <Trophy size={32} />
+  }
+];
+
+export const publications: Publication[] = [
+  {
+    id: 1,
+    title: "An Integrated Deep Learning and Large Language Model Framework for Automated Medical Image Analysis and Radiology Report Generation: A Conceptual Study",
+    authors: "Hamza Mohammad Syed, Fadeel Ur Raheman",
+    journal: "International Journal of Engineering Science & Humanities",
+    issue: "Vol. 16, Issue 04, pp. 830-850",
+    date: "Dec 2026",
+    summary: "Proposes a framework that pairs deep learning image encoders with large language models to analyse medical scans and draft radiology reports under radiologist supervision.",
+    link: "https://www.ijesh.com/j/article/view/1500"
+  },
+  {
+    id: 2,
+    title: "Evaluating the Accuracy, Reliability and Limitations of Large Language Models in Medical Diagnosis",
+    authors: "Hamza Mohammad",
+    journal: "International Journal of Research & Technology",
+    issue: "Vol. 14, Issue 4, pp. 834-855",
+    date: "Dec 2026",
+    summary: "Examines how well large language models perform in medical diagnosis, and the risks around hallucination, bias, patient privacy and clinical accountability.",
+    link: "https://ijrt.org/j/article/view/2141"
   }
 ];
 

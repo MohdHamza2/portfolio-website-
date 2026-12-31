@@ -4,17 +4,17 @@ import { education } from '../data';
 
 export default function Education() {
   return (
-    <section id="about" className="py-24 relative">
+    <section id="about" className="py-14 md:py-24 relative">
       <div className="container mx-auto px-4 z-10 relative">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-5xl font-extrabold mb-20 text-center bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text"
+          className="text-3xl md:text-5xl font-extrabold mb-10 md:mb-20 text-center bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text"
         >
           Educational Journey
         </motion.h2>
-        <div className="space-y-12 max-w-5xl mx-auto relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-blue-500/30 before:to-transparent">
+        <div className="space-y-6 md:space-y-12 max-w-5xl mx-auto relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-blue-500/30 before:to-transparent">
           {education.map((edu, index) => (
             <div key={edu.id} className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
               
@@ -27,7 +27,7 @@ export default function Education() {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8 shadow-2xl hover:border-blue-500/50 transition-colors ml-auto md:ml-0"
+                className="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-5 md:p-8 shadow-2xl hover:border-blue-500/50 transition-colors ml-auto md:ml-0"
               >
                 <div className="flex flex-col gap-3">
                   <h3 className="text-xl md:text-2xl font-bold text-gray-100">{edu.degree}</h3>

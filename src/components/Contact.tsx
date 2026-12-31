@@ -17,7 +17,7 @@ export default function Contact() {
 
   return (
     <>
-      <section id="contact" className="py-24 relative overflow-hidden bg-gradient-to-t from-gray-900 via-black to-black">
+      <section id="contact" className="py-14 md:py-24 relative overflow-hidden bg-gradient-to-t from-gray-900 via-black to-black">
         <div className="absolute top-0 left-1/2 w-[800px] h-[400px] bg-blue-500/10 rounded-full blur-[150px] pointer-events-none -translate-x-1/2 opacity-50" />
         
         <div className="container mx-auto px-4 z-10 relative max-w-7xl">
@@ -25,12 +25,12 @@ export default function Contact() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-extrabold mb-6 bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
+            <h2 className="text-3xl md:text-5xl font-extrabold mb-6 bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
               Let's Connect & Collaborate
             </h2>
-            <p className="text-gray-300 max-w-2xl mx-auto text-lg leading-relaxed font-medium">
+            <p className="text-gray-300 max-w-2xl mx-auto text-base md:text-lg leading-relaxed font-medium">
               I'm always excited to discuss innovative projects, AI/ML solutions, startup opportunities, 
               or collaborations in medical technology. Let's build something amazing!
             </p>
@@ -38,7 +38,7 @@ export default function Contact() {
           
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Side: Contact Cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 gap-3 sm:gap-6">
               {[
                 { icon: <Github size={32} />, title: "GitHub", link: "https://github.com/MohdHamza2", text: "MohdHamza2", color: "text-gray-400", hover: "hover:border-gray-500/50" },
                 { icon: <Mail size={32} />, title: "Email", link: "mailto:Mohammedhamza.2k19@gmail.com", text: "Mohammedhamza...", color: "text-blue-400", hover: "hover:border-blue-500/50" },
@@ -54,7 +54,7 @@ export default function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
-                  className={`backdrop-blur-md bg-white/5 border border-white/10 p-6 rounded-2xl shadow-xl transition-all group hover:-translate-y-2 ${item.hover} flex flex-col items-center text-center`}
+                  className={`backdrop-blur-md bg-white/5 border border-white/10 p-4 sm:p-6 rounded-2xl shadow-xl transition-all group hover:-translate-y-2 ${item.hover} flex flex-col items-center text-center`}
                 >
                   <div className={`${item.color} mb-4 group-hover:scale-110 transition-transform`}>
                     {item.icon}
@@ -73,7 +73,7 @@ export default function Contact() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4 }}
-              className="backdrop-blur-xl bg-white/5 border border-white/10 p-8 md:p-10 rounded-3xl shadow-2xl relative overflow-hidden"
+              className="backdrop-blur-xl bg-white/5 border border-white/10 p-5 md:p-10 rounded-3xl shadow-2xl relative overflow-hidden"
             >
               {/* Decorative gradient orb for the form background */}
               <div className="absolute -top-24 -right-24 w-64 h-64 bg-purple-500/20 rounded-full blur-[80px] pointer-events-none" />
